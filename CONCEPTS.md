@@ -38,6 +38,28 @@ sent and send it today unchanged—late is still on time." Instantly legible
 and warm, but the unsent-message idea is closer to a greeting-card line;
 the blurry photo is the smaller, fresher thing nobody has given a day to.
 
-## Final entry (137 characters)
+## Revision pass
 
-Blurry Photo Day: rescue one out-of-focus photo, caption what you remember feeling—not what you see—and send it to someone who was there.
+Critique of the 137-char draft: name memorable, ritual doable today in a
+minute, charm in sending it to someone who was there. Two weaknesses:
+"rescue" never says from what, and "what you remember feeling" is the
+wordiest phrase in the entry.
+
+Variants counted exactly, scored charm/name/doable/no-filler/twist (/25):
+
+| Variant | Chars | Score | Verdict |
+|---------|-------|-------|---------|
+| A original ("remember feeling") | 137 | 23 | rescue unexplained |
+| B "rescue … from deletion", "what you felt" | 139 | 25 | stakes clear, no filler |
+| C "keep …", commas | 137 | 21 | weaker verb, twist flattened |
+| D "find a blurry photo you almost deleted … saw" | 136 | 22 | repeats "blurry" |
+| E "don't delete that blurry photo" | 139 | 23 | negative opening |
+| F "rescue …", "what you felt" only | 125 | 24 | tight, rescue still unexplained |
+
+B wins: "from deletion" gives the rescue stakes, and "what you felt"
+contrasts with present-tense "what you see" better than "remember
+feeling" did.
+
+## Final entry (139 characters)
+
+Blurry Photo Day: rescue one out-of-focus photo from deletion, caption what you felt—not what you see—and send it to someone who was there.
